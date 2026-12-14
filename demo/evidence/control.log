@@ -1,0 +1,57 @@
+Separate local control on the same Linux amd64 Python image and r10399 wheel as the comparison.
+Sphinx 378a332a8fb7 with only git diff 378a332a8fb7 d19cbb5083c5 -- sphinx applied (demo/fix.patch).
+No changes to the test, fixtures, command, dependency pins or Docutils wheel.
+python -m pytest -q --tb=short tests/test_extensions/test_ext_doctest.py::test_highlight_language_default
+
+Consumer consumer | wheel /wheels/report~1/docutils-1.0b1.dev0-py3-none-any.whl | patch fix
+Processing /wheels/report~1/docutils-1.0b1.dev0-py3-none-any.whl
+Installing collected packages: docutils
+  Attempting uninstall: docutils
+    Found existing installation: docutils 0.22.3
+    Uninstalling docutils-0.22.3:
+      Successfully uninstalled docutils-0.22.3
+Successfully installed docutils-1.0b1.dev0
+No broken requirements found.
+99abb05254d1c07e1b965f37dad69636a3a7f27a245868331131c3c157ef411e  requirements.txt
+5c06206066aeee71cb2a468dc36964bd75689e58c36cdb2dc4221cf33ff72348  tests/test_extensions/test_ext_doctest.py
+f0497d092907fea7765da38f72f82830afbe6d17405185b79a459ae23263d36c  tests/roots/test-ext-doctest/conf.py
+208cf4fdafc7cc0a8186c6a9cfa60af8257875f2d53c90b2b88f56ddb208ce49  tests/roots/test-ext-doctest/doctest.txt
+Package                       Version
+----------------------------- ----------
+alabaster                     1.0.0
+babel                         2.17.0
+certifi                       2025.11.12
+charset-normalizer            3.4.4
+docutils                      1.0b1.dev0
+flit_core                     3.12.0
+idna                          3.11
+imagesize                     1.4.1
+iniconfig                     2.3.0
+Jinja2                        3.1.6
+MarkupSafe                    3.0.3
+packaging                     25.0
+pip                           26.0.1
+pluggy                        1.6.0
+Pygments                      2.19.2
+pytest                        9.0.1
+requests                      2.32.5
+roman-numerals                3.1.0
+snowballstemmer               3.0.1
+sphinxcontrib-applehelp       2.0.0
+sphinxcontrib-devhelp         2.0.0
+sphinxcontrib-htmlhelp        2.1.0
+sphinxcontrib-jsmath          1.0.1
+sphinxcontrib-qthelp          2.0.0
+sphinxcontrib-serializinghtml 2.0.0
+urllib3                       2.5.0
+.                                                                        [100%]CPython 3.13.13 Linux x86_64
+Sphinx 9.1.1 /work/sphinx/__init__.py
+Docutils 1.0b1.dev distribution 1.0b1.dev0 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/sphinx/__init__.py
+ee30708b5ced4c0892e3fc9318cef8950cbc9cbc5cdc662edae37208786a4771 /work/sphinx/transforms/__init__.py
+547dfc470fbf47ee743e8591b477d967d93d1d3c26680ce995939e31223957a5 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+83c5f84673cfbd2497db6ed0042ccf4e861efc02c615f07eaafdaf41b11b9b8d /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+Loaded parser matches installed wheel SHA-256 519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6
+
+1 passed in 0.71s
+exit=0

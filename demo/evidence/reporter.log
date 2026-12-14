@@ -1,0 +1,90 @@
+Separate local cross-checks at Sphinx e44a40eb2f810558ccd9da1425421270ccb81351 (reporter).
+Same focused environment and test command. Selected output, with source-only d19cbb5 patch in final run only.
+
+Locked 0.22.3
+Consumer reporter | wheel locked | patch
+99abb05254d1c07e1b965f37dad69636a3a7f27a245868331131c3c157ef411e  requirements.txt
+5c06206066aeee71cb2a468dc36964bd75689e58c36cdb2dc4221cf33ff72348  tests/test_extensions/test_ext_doctest.py
+f0497d092907fea7765da38f72f82830afbe6d17405185b79a459ae23263d36c  tests/roots/test-ext-doctest/conf.py
+208cf4fdafc7cc0a8186c6a9cfa60af8257875f2d53c90b2b88f56ddb208ce49  tests/roots/test-ext-doctest/doctest.txt
+.                                                                        [100%]CPython 3.13.13 Linux x86_64
+Sphinx 9.1.1 /work/sphinx/__init__.py
+Docutils 0.22.3 distribution 0.22.3 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/sphinx/__init__.py
+f7d0a84ef9815ae95a2e589a70edf4866b7c5834e2de3634519b3fbf8fb2d065 /work/sphinx/transforms/__init__.py
+9995cf4d5c63ef79b480e4892ac41c712b143e38e3bbb138d67f1cce0160d585 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+c3b4fa34978cf61ae102e663d167d0adafc766d81def14e7c9bea657d52f5825 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+1 passed in 0.55s
+exit=0
+
+r10398 parent
+Consumer reporter | wheel /wheels/report~2/docutils-1.0b1.dev0-py3-none-any.whl | patch
+99abb05254d1c07e1b965f37dad69636a3a7f27a245868331131c3c157ef411e  requirements.txt
+5c06206066aeee71cb2a468dc36964bd75689e58c36cdb2dc4221cf33ff72348  tests/test_extensions/test_ext_doctest.py
+f0497d092907fea7765da38f72f82830afbe6d17405185b79a459ae23263d36c  tests/roots/test-ext-doctest/conf.py
+208cf4fdafc7cc0a8186c6a9cfa60af8257875f2d53c90b2b88f56ddb208ce49  tests/roots/test-ext-doctest/doctest.txt
+.                                                                        [100%]CPython 3.13.13 Linux x86_64
+Sphinx 9.1.1 /work/sphinx/__init__.py
+Docutils 1.0b1.dev distribution 1.0b1.dev0 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/sphinx/__init__.py
+f7d0a84ef9815ae95a2e589a70edf4866b7c5834e2de3634519b3fbf8fb2d065 /work/sphinx/transforms/__init__.py
+547dfc470fbf47ee743e8591b477d967d93d1d3c26680ce995939e31223957a5 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+bc7e764a70579119dec7791eb0794b85dfb1748feeadda5ace9cbbd3527452a3 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+Loaded parser matches installed wheel SHA-256 da231ab2a592b7a0ca2438446a034f500ec3dd5f944b91b5fcf6422531ee2a67
+1 passed, 1 warning in 0.55s
+exit=0
+
+r10399 introducing change
+Consumer reporter | wheel /wheels/report~1/docutils-1.0b1.dev0-py3-none-any.whl | patch
+99abb05254d1c07e1b965f37dad69636a3a7f27a245868331131c3c157ef411e  requirements.txt
+5c06206066aeee71cb2a468dc36964bd75689e58c36cdb2dc4221cf33ff72348  tests/test_extensions/test_ext_doctest.py
+f0497d092907fea7765da38f72f82830afbe6d17405185b79a459ae23263d36c  tests/roots/test-ext-doctest/conf.py
+208cf4fdafc7cc0a8186c6a9cfa60af8257875f2d53c90b2b88f56ddb208ce49  tests/roots/test-ext-doctest/doctest.txt
+F                                                                        [100%]CPython 3.13.13 Linux x86_64
+Sphinx 9.1.1 /work/sphinx/__init__.py
+Docutils 1.0b1.dev distribution 1.0b1.dev0 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/sphinx/__init__.py
+f7d0a84ef9815ae95a2e589a70edf4866b7c5834e2de3634519b3fbf8fb2d065 /work/sphinx/transforms/__init__.py
+547dfc470fbf47ee743e8591b477d967d93d1d3c26680ce995939e31223957a5 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+83c5f84673cfbd2497db6ed0042ccf4e861efc02c615f07eaafdaf41b11b9b8d /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+Loaded parser matches installed wheel SHA-256 519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6
+E   KeyError: 'language'
+FAILED tests/test_extensions/test_ext_doctest.py::test_highlight_language_default - KeyError: 'language'
+1 failed, 1 warning in 0.59s
+exit=1
+
+r10400 reported 335c924f838ac9180231cf2164f301cc6f6b4ca1
+Consumer reporter | wheel /wheels/report/docutils-1.0b1.dev0-py3-none-any.whl | patch
+99abb05254d1c07e1b965f37dad69636a3a7f27a245868331131c3c157ef411e  requirements.txt
+5c06206066aeee71cb2a468dc36964bd75689e58c36cdb2dc4221cf33ff72348  tests/test_extensions/test_ext_doctest.py
+f0497d092907fea7765da38f72f82830afbe6d17405185b79a459ae23263d36c  tests/roots/test-ext-doctest/conf.py
+208cf4fdafc7cc0a8186c6a9cfa60af8257875f2d53c90b2b88f56ddb208ce49  tests/roots/test-ext-doctest/doctest.txt
+F                                                                        [100%]CPython 3.13.13 Linux x86_64
+Sphinx 9.1.1 /work/sphinx/__init__.py
+Docutils 1.0b1.dev distribution 1.0b1.dev0 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/sphinx/__init__.py
+f7d0a84ef9815ae95a2e589a70edf4866b7c5834e2de3634519b3fbf8fb2d065 /work/sphinx/transforms/__init__.py
+547dfc470fbf47ee743e8591b477d967d93d1d3c26680ce995939e31223957a5 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+2cf05b9770cac3d9c2996474264fe500a8233650ca8708a257a097c616280de7 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+Loaded parser matches installed wheel SHA-256 d328556af4f3d883119f08d279a117e2e1e90af7c4cbdcb5cd69696b65e3df1d
+E   KeyError: 'language'
+FAILED tests/test_extensions/test_ext_doctest.py::test_highlight_language_default - KeyError: 'language'
+1 failed, 1 warning in 0.70s
+exit=1
+
+r10400 with Sphinx source fix
+Consumer reporter | wheel /wheels/report/docutils-1.0b1.dev0-py3-none-any.whl | patch fix
+99abb05254d1c07e1b965f37dad69636a3a7f27a245868331131c3c157ef411e  requirements.txt
+5c06206066aeee71cb2a468dc36964bd75689e58c36cdb2dc4221cf33ff72348  tests/test_extensions/test_ext_doctest.py
+f0497d092907fea7765da38f72f82830afbe6d17405185b79a459ae23263d36c  tests/roots/test-ext-doctest/conf.py
+208cf4fdafc7cc0a8186c6a9cfa60af8257875f2d53c90b2b88f56ddb208ce49  tests/roots/test-ext-doctest/doctest.txt
+.                                                                        [100%]CPython 3.13.13 Linux x86_64
+Sphinx 9.1.1 /work/sphinx/__init__.py
+Docutils 1.0b1.dev distribution 1.0b1.dev0 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/sphinx/__init__.py
+ee30708b5ced4c0892e3fc9318cef8950cbc9cbc5cdc662edae37208786a4771 /work/sphinx/transforms/__init__.py
+547dfc470fbf47ee743e8591b477d967d93d1d3c26680ce995939e31223957a5 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+2cf05b9770cac3d9c2996474264fe500a8233650ca8708a257a097c616280de7 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+Loaded parser matches installed wheel SHA-256 d328556af4f3d883119f08d279a117e2e1e90af7c4cbdcb5cd69696b65e3df1d
+1 passed in 0.60s
+exit=0

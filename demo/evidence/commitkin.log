@@ -1,0 +1,78 @@
+Commitkin / downstream compatibility · commitkin/demo-docutils#1
+Production GitHub App commitkin (2043789) · check 151638793786
+Comparison 01a27482-64e4-72a3-929a-9d863b0a7306 · execution 01a27482-64e6-7ad2-9876-3fcc05cd7d70
+Consumer commitkin/demo-sphinx-doctest c087d80af10e58bb5e5586a789f02a6fc8bee831 · Actions 49285453711
+Upstream Sphinx 378a332a8fb7cc608d51c17e3732e57ef3ab0543 · original test blob c8a12c24de88de60f8ad110f3342ee4a4691f427
+Base dcc4fcbdd3455c1bd9176491ae16737609dc467b = docutils/ at f7b99cdf72ebd7fa2e2f6f0f9ba50c53edd7aeac (r10398)
+Head d39d69e4fd88edc4f2f5767b6279dc29a7fd0cfa = docutils/ at fb0064c5f8b7fc84b75cfc28e50d034c0a7efadd (r10399)
+Proposed merge 5deebca97490c3af69b52df995b5b4e9381821a8 · same tree as head dad73626e363c052624654c61c16ee885e1a7028
+python -m pytest -q --tb=short tests/test_extensions/test_ext_doctest.py::test_highlight_language_default
+
+Selected workflow lines in order with UTC timestamps. Setup noise and captured builder output omitted.
+The hashed pins include Docutils 0.22.3. The test intentionally overrides Sphinx's >=0.21,<0.23 range.
+
+2026-12-14T12:24:00.9564272Z   COMMITKIN_PYTHON_IMAGE: python:3.13.13-bookworm@sha256:0544e35a04d3d3272a5e180a402065bfa84402bf39431a727f8989e32ffce979
+2026-12-14T12:24:00.9567388Z   COMMITKIN_PYTHON_BUILD_SETUP: find . -type f -exec touch -d @1788642527 {} +
+2026-12-14T12:24:00.9582033Z   COMMITKIN_BINARY_SHA256: 0accea92adf72b7af9e8e5aeb730fbad86e4e63132eae56aa07f83d7d604424b
+2026-12-14T12:24:26.3995751Z   Created wheel for docutils: filename=docutils-1.0b1.dev0-py3-none-any.whl size=625374 sha256=da231ab2a592b7a0ca2438446a034f500ec3dd5f944b91b5fcf6422531ee2a67
+2026-12-14T12:24:31.8936705Z Successfully installed alabaster-1.0.0 babel-2.17.0 certifi-2025.11.12 charset-normalizer-3.4.4 docutils-0.22.3 flit-core-3.12.0 idna-3.11 imagesize-1.4.1 iniconfig-2.3.0 jinja2-3.1.6 markupsafe-3.0.3 packaging-25.0 pluggy-1.6.0 pygments-2.19.2 pytest-9.0.1 requests-2.32.5 roman-numerals-3.1.0 snowballstemmer-3.0.1 sphinxcontrib-applehelp-2.0.0 sphinxcontrib-devhelp-2.0.0 sphinxcontrib-htmlhelp-2.1.0 sphinxcontrib-jsmath-1.0.1 sphinxcontrib-qthelp-2.0.0 sphinxcontrib-serializinghtml-2.0.0 urllib3-2.5.0
+2026-12-14T12:24:32.5945811Z Successfully installed docutils-1.0b1.dev0
+2026-12-14T12:24:34.6622627Z No broken requirements found.
+2026-12-14T12:24:35.1180183Z COMMITKIN_PACKAGE {"installed": "da231ab2a592b7a0ca2438446a034f500ec3dd5f944b91b5fcf6422531ee2a67", "artifact": "da231ab2a592b7a0ca2438446a034f500ec3dd5f944b91b5fcf6422531ee2a67", "dependencies": "4035d2a7ff4e245d2943cf97b3838a6343d0e0a6cbf596c69d6ec7c236ef66a4"}
+2026-12-14T12:24:35.1308744Z COMMITKIN_TEST_START
+2026-12-14T12:24:36.1647259Z .                                                                        [100%]CPython 3.13.13 Linux x86_64
+2026-12-14T12:24:36.1648011Z Sphinx 9.1.1 /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/__init__.py
+2026-12-14T12:24:36.1648854Z Docutils 1.0b1.dev distribution 1.0b1.dev0 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+2026-12-14T12:24:36.1650286Z 3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/__init__.py
+2026-12-14T12:24:36.1651848Z f7d0a84ef9815ae95a2e589a70edf4866b7c5834e2de3634519b3fbf8fb2d065 /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/transforms/__init__.py
+2026-12-14T12:24:36.1653094Z 547dfc470fbf47ee743e8591b477d967d93d1d3c26680ce995939e31223957a5 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+2026-12-14T12:24:36.1654446Z bc7e764a70579119dec7791eb0794b85dfb1748feeadda5ace9cbbd3527452a3 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+2026-12-14T12:24:36.1655589Z Loaded parser matches installed wheel SHA-256 da231ab2a592b7a0ca2438446a034f500ec3dd5f944b91b5fcf6422531ee2a67
+2026-12-14T12:24:36.1661831Z tests/test_extensions/test_ext_doctest.py::test_highlight_language_default
+2026-12-14T12:24:36.1665219Z 1 passed, 1 warning in 0.53s
+2026-12-14T12:24:36.1665500Z COMMITKIN_RESULTS {"passed": 1, "failures": []}
+2026-12-14T12:24:38.4886556Z   Created wheel for docutils: filename=docutils-1.0b1.dev0-py3-none-any.whl size=625562 sha256=519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6
+2026-12-14T12:24:43.9759994Z Successfully installed alabaster-1.0.0 babel-2.17.0 certifi-2025.11.12 charset-normalizer-3.4.4 docutils-0.22.3 flit-core-3.12.0 idna-3.11 imagesize-1.4.1 iniconfig-2.3.0 jinja2-3.1.6 markupsafe-3.0.3 packaging-25.0 pluggy-1.6.0 pygments-2.19.2 pytest-9.0.1 requests-2.32.5 roman-numerals-3.1.0 snowballstemmer-3.0.1 sphinxcontrib-applehelp-2.0.0 sphinxcontrib-devhelp-2.0.0 sphinxcontrib-htmlhelp-2.1.0 sphinxcontrib-jsmath-1.0.1 sphinxcontrib-qthelp-2.0.0 sphinxcontrib-serializinghtml-2.0.0 urllib3-2.5.0
+2026-12-14T12:24:44.6811036Z Successfully installed docutils-1.0b1.dev0
+2026-12-14T12:24:46.7370478Z No broken requirements found.
+2026-12-14T12:24:47.1942213Z COMMITKIN_PACKAGE {"installed": "519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6", "artifact": "519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6", "dependencies": "4035d2a7ff4e245d2943cf97b3838a6343d0e0a6cbf596c69d6ec7c236ef66a4"}
+2026-12-14T12:24:47.2075132Z COMMITKIN_TEST_START
+2026-12-14T12:24:48.3077518Z F                                                                        [100%]CPython 3.13.13 Linux x86_64
+2026-12-14T12:24:48.3078615Z Sphinx 9.1.1 /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/__init__.py
+2026-12-14T12:24:48.3079847Z Docutils 1.0b1.dev distribution 1.0b1.dev0 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+2026-12-14T12:24:48.3081145Z 3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/__init__.py
+2026-12-14T12:24:48.3082367Z f7d0a84ef9815ae95a2e589a70edf4866b7c5834e2de3634519b3fbf8fb2d065 /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/transforms/__init__.py
+2026-12-14T12:24:48.3083503Z 547dfc470fbf47ee743e8591b477d967d93d1d3c26680ce995939e31223957a5 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+2026-12-14T12:24:48.3084642Z 83c5f84673cfbd2497db6ed0042ccf4e861efc02c615f07eaafdaf41b11b9b8d /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+2026-12-14T12:24:48.3085671Z Loaded parser matches installed wheel SHA-256 519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6
+2026-12-14T12:24:48.3087335Z tests/test_extensions/test_ext_doctest.py:38: in test_highlight_language_default
+2026-12-14T12:24:48.3087842Z     assert node['language'] in {'python', 'pycon', 'none'}
+2026-12-14T12:24:48.3088613Z /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/nodes.py:700: in __getitem__
+2026-12-14T12:24:48.3089108Z     return self.attributes[key]
+2026-12-14T12:24:48.3089866Z E   KeyError: 'language'
+2026-12-14T12:24:48.3099932Z tests/test_extensions/test_ext_doctest.py::test_highlight_language_default
+2026-12-14T12:24:48.3103373Z FAILED tests/test_extensions/test_ext_doctest.py::test_highlight_language_default - KeyError: 'language'
+2026-12-14T12:24:48.3103876Z 1 failed, 1 warning in 0.59s
+2026-12-14T12:24:48.3104477Z COMMITKIN_RESULTS {"passed": 0, "failures": ["tests/test_extensions/test_ext_doctest.py::test_highlight_language_default call KeyError: 'language'"]}
+2026-12-14T12:24:54.3993002Z Successfully installed alabaster-1.0.0 babel-2.17.0 certifi-2025.11.12 charset-normalizer-3.4.4 docutils-0.22.3 flit-core-3.12.0 idna-3.11 imagesize-1.4.1 iniconfig-2.3.0 jinja2-3.1.6 markupsafe-3.0.3 packaging-25.0 pluggy-1.6.0 pygments-2.19.2 pytest-9.0.1 requests-2.32.5 roman-numerals-3.1.0 snowballstemmer-3.0.1 sphinxcontrib-applehelp-2.0.0 sphinxcontrib-devhelp-2.0.0 sphinxcontrib-htmlhelp-2.1.0 sphinxcontrib-jsmath-1.0.1 sphinxcontrib-qthelp-2.0.0 sphinxcontrib-serializinghtml-2.0.0 urllib3-2.5.0
+2026-12-14T12:24:55.1051460Z Successfully installed docutils-1.0b1.dev0
+2026-12-14T12:24:57.1810485Z No broken requirements found.
+2026-12-14T12:24:57.6363002Z COMMITKIN_PACKAGE {"installed": "519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6", "artifact": "519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6", "dependencies": "4035d2a7ff4e245d2943cf97b3838a6343d0e0a6cbf596c69d6ec7c236ef66a4"}
+2026-12-14T12:24:57.6492973Z COMMITKIN_TEST_START
+2026-12-14T12:24:58.7446466Z F                                                                        [100%]CPython 3.13.13 Linux x86_64
+2026-12-14T12:24:58.7448854Z Sphinx 9.1.1 /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/__init__.py
+2026-12-14T12:24:58.7450219Z Docutils 1.0b1.dev distribution 1.0b1.dev0 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+2026-12-14T12:24:58.7451609Z 3a9bedb9d3341528154190df813152d44616d96e639aefde0005fad3f4a6b79e /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/__init__.py
+2026-12-14T12:24:58.7453185Z f7d0a84ef9815ae95a2e589a70edf4866b7c5834e2de3634519b3fbf8fb2d065 /work/commitkin-demo-sphinx-doctest-c087d80/sphinx/transforms/__init__.py
+2026-12-14T12:24:58.7454783Z 547dfc470fbf47ee743e8591b477d967d93d1d3c26680ce995939e31223957a5 /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/__init__.py
+2026-12-14T12:24:58.7456379Z 83c5f84673cfbd2497db6ed0042ccf4e861efc02c615f07eaafdaf41b11b9b8d /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/parsers/rst/states.py
+2026-12-14T12:24:58.7457882Z Loaded parser matches installed wheel SHA-256 519ccd2e393fd079f872779e0c9a218fb8640243a1079eda65bc5f755b8ba3b6
+2026-12-14T12:24:58.7460874Z tests/test_extensions/test_ext_doctest.py:38: in test_highlight_language_default
+2026-12-14T12:24:58.7461641Z     assert node['language'] in {'python', 'pycon', 'none'}
+2026-12-14T12:24:58.7462786Z /tmp/commitkin-venv/lib/python3.13/site-packages/docutils/nodes.py:700: in __getitem__
+2026-12-14T12:24:58.7463520Z     return self.attributes[key]
+2026-12-14T12:24:58.7464311Z E   KeyError: 'language'
+2026-12-14T12:24:58.7479753Z tests/test_extensions/test_ext_doctest.py::test_highlight_language_default
+2026-12-14T12:24:58.7485110Z FAILED tests/test_extensions/test_ext_doctest.py::test_highlight_language_default - KeyError: 'language'
+2026-12-14T12:24:58.7485934Z 1 failed, 1 warning in 0.59s
+2026-12-14T12:24:58.7486919Z COMMITKIN_RESULTS {"passed": 0, "failures": ["tests/test_extensions/test_ext_doctest.py::test_highlight_language_default call KeyError: 'language'"]}
